@@ -1,0 +1,34 @@
+[
+  {
+    "name": "智能手机",
+    "description": "高性能智能手机，配备先进的处理器和摄像头",
+    "price": 2999,
+    "category": "电子产品",
+    "image": "https://via.placeholder.com/300x200",
+    "stock": 50
+  },
+  {
+    "name": "笔记本电脑",
+    "description": "轻薄便携的笔记本电脑，适合办公和娱乐",
+    "price": 5999,
+    "category": "电子产品",
+    "image": "https://via.placeholder.com/300x200",
+    "stock": 30
+  },
+  {
+    "name": "运动鞋",
+    "description": "舒适透气的运动鞋，适合各种运动",
+    "price": 399,
+    "category": "服装鞋帽",
+    "image": "https://via.placeholder.com/300x200",
+    "stock": 100
+  },
+  {
+    "name": "咖啡机",
+    "description": "全自动咖啡机，制作各种口味的咖啡",
+    "price": 1299,
+    "category": "家电",
+    "image": "https://via.placeholder.com/300x200",
+    "stock": 20
+  }
+]
